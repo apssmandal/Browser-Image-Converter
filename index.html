@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Image Converter - Change Formats Locally</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Browser Image Converter</h1>
+        <p>Change image formats securely without leaving your browser.</p>
+    </header>
+
+    <div class="upload-area" id="dropZone">
+        <div class="upload-icon">🔄</div>
+        <strong>Drag & Drop Images</strong> or Click to Upload
+        <input type="file" id="fileInput" class="hidden" style="display:none" accept="image/*" multiple>
+    </div>
+
+    <div id="mainControls" class="controls hidden">
+        <div class="select-group">
+            <label for="formatSelect">Convert to:</label>
+            <select id="formatSelect">
+                <option value="image/png">PNG</option>
+                <option value="image/jpeg">JPG</option>
+                <option value="image/webp">WEBP</option>
+            </select>
+        </div>
+        <button id="downloadAllBtn">Download All Converted</button>
+    </div>
+
+    <div id="gallery"></div>
+
+    <footer>
+        <p>Developed by <a href="https://github.com/apssmandal/" target="_blank">Apssmandal</a></p>
+    </footer>
+</div>
+
+<script src="script.js"></script
+</body>
+</html>
